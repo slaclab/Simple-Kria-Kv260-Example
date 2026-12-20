@@ -61,7 +61,7 @@ requires the ``-c`` clean flag:
 .. code-block:: bash
 
    cd Simple-Kria-Kv260-Example/firmware/targets/SimpleKriaKv260Example/
-   ./BuildYoctoProject -c -f images/<TargetName>-<PRJ_VERSION>-<YYYYMMDDHHMMSS>-<user>-<git-short-SHA>.xsa
+   ./BuildYoctoProject.sh -c -f images/<TargetName>-<PRJ_VERSION>-<YYYYMMDDHHMMSS>-<user>-<git-short-SHA>.xsa
 
 For the shared Yocto build narrative (bare-metal vs Docker, build-output
 redirection, host-package prerequisites), see
